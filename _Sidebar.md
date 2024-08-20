@@ -12,9 +12,9 @@ VTS Manual
 - [Mail](mailto:denchi@denchisoft.com)
 
 ### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Documentation
-* [Hardware Requirements](https://github.com/ebikatsudon/VTubeStudio/wiki/Hardware-Requirements/)
+* [[Hardware Requirements]]
 * [[Known Issues]]
-* [Where to get models?](https://github.com/DenchiSoft/VTubeStudio/wiki/Models)
+* [Where to get models?]
 * [[Android vs. iPhone vs. Webcam]]
 * [[Getting Started]]
 * [[Loading your own Models]]
