@@ -38,7 +38,7 @@ VTS Manual
 * [[Hand-Tracking]]
 * [[Lipsync]]
 * [[Controlling multiple models with one Webcam or iPhone/Android device]]
-* [Connection Issues & Troubleshooting](https://github.com/DenchiSoft/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting)
+* [Connection Issues & Troubleshooting](https://github.com/ebikatsudon/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting)
 * [[Taking/Sharing Screenshots]]
 * [[Item System]]
 * [[Live2D-Items]]
