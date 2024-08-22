@@ -12,9 +12,9 @@ VTS Manual
 - [Mail](mailto:denchi@denchisoft.com)
 
 ### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] Documentation
-* [Introduction & Requirements](https://github.com/DenchiSoft/VTubeStudio/wiki/Introduction-&-Requirements)
+* [[Hardware Requirements]]
 * [[Known Issues]]
-* [Where to get models?](https://github.com/DenchiSoft/VTubeStudio/wiki/Models)
+* [Where to get models?](https://github.com/ebikatsudon/VTubeStudio/wiki/Models/)
 * [[Android vs. iPhone vs. Webcam]]
 * [[Getting Started]]
 * [[Loading your own Models]]
@@ -38,7 +38,7 @@ VTS Manual
 * [[Hand-Tracking]]
 * [[Lipsync]]
 * [[Controlling multiple models with one Webcam or iPhone/Android device]]
-* [Connection Issues & Troubleshooting](https://github.com/DenchiSoft/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting)
+* [Connection Issues & Troubleshooting](https://github.com/ebikatsudon/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting)
 * [[Taking/Sharing Screenshots]]
 * [[Item System]]
 * [[Live2D-Items]]
