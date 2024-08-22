@@ -1,8 +1,6 @@
 [[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/logo/vts_logo_with_name.png|alt="VTube Studio Logo"|width=630px]]](https://github.com/DenchiSoft/VTubeStudio/wiki)
 
-Welcome to the VTube Studio Manual!
-
-## What is VTube Studio?
+## Welcome to the VTube Studio Manual!
 
 **VTube Studio** is an app that uses your smartphone or webcam to track your face and animate a [Live2D Cubism Model](https://www.live2d.com/en/) accordingly. The model can be shown directly on your phone, or the face-tracking data can be streamed over your local network to show the model on your PC.
 
@@ -16,9 +14,9 @@ In terms of tracking quality, **iOS \> Webcam \> Android**
 
 **NOTE: VTube Studio DOES NOT support 3D models (VRoid/VRM).**
 
-If you have a 3D model, VTube Studio ***WILL NOT*** be suitable for your needs. Consider using [VSeeFace](https://www.vseeface.icu/) for your tracking needs instead. You can use, however, use VTube Studio to control your 3D models in VSeeFace using high quality iOS tracking. [More info on that here.](https://github.com/DenchiSoft/VTubeStudio/wiki/Sending-data-to-VSeeFace/)
+If you have a 3D model, VTube Studio ***WILL NOT*** be suitable for your needs. Consider using [VSeeFace](https://www.vseeface.icu/) for your tracking needs instead. You can use, however, use VTube Studio to control your 3D models in VSeeFace using high quality iOS tracking. [More info on that here.](https://github.com/ebikatsudon/VTubeStudio/wiki/Sending-data-to-VSeeFace/)
 
-## Where to Download VTube Studio
+## Where to Download
 
 There are two versions of VTube Studio: the smartphone app (Android or iOS), and the desktop app (Windows or macOS) on Steam. If you are using a webcam for your face tracking, you don't need the smartphone app. You can download your desired version of VTube Studio from the links below:
 
@@ -40,9 +38,8 @@ If you're new to VTube Studio, check out some of the resources below to get star
 
 * [Hardware Requirements](https://github.com/ebikatsudon/VTubeStudio/wiki/Hardware-Requirements/)
 * [Getting Started with VTube Studio](https://github.com/DenchiSoft/VTubeStudio/wiki/Getting-Started)
+* [Setting Up VTube Studio for VSeeFace](https://github.com/ebikatsudon/VTubeStudio/wiki/Sending-data-to-VSeeFace/)
 * [Frequently Asked Questions](https://github.com/DenchiSoft/VTubeStudio/wiki/FAQ)
-
-
 
 ## Need Help?
 
@@ -52,6 +49,9 @@ If you have a question, it may have already been answered in the [FAQ](https://g
 * [Twitter](https://twitter.com/VTubeStudio)
 * [Mail](mailto:denchi@denchisoft.com)
 * [Website](https://denchisoft.com)
+
+## For Developers
+Want to create your own app that receives tracking data from VTube Studio? Check out [this page](https://github.com/DenchiSoft/VTubeStudioBlendshapeUDPReceiverTest) ❤️
 
 ## Non-English versions of this manual
 
