@@ -1,8 +1,10 @@
-VTube Studio consists of the smartphone app (iOS/Android) and the PC app (Windows/macOS). Both are very similar. Let's look at the interface of the smartphone app first.
+VTube Studio consists of the smartphone app (iOS/Android) and the PC app (Windows/macOS). Both are very similar -- below you can see the main menu for the smartphone app on the left, and the main menu for the PC app on the right.
 
-The very first time you start up VTube Studio, you'll be prompted to grant the app permission to access your media files, to take pictures, and to record video and audio. You must grant these permissions in order for VTube Studio to work properly.
+The very first time you start up VTube Studio on your smartphone, you'll be prompted to grant the app permission to access your media files, to take pictures, and to record video and audio. You must grant these permissions in order for VTube Studio to work properly.
 
 Once the app has started, you will see two pop-up notifications. The first is a warning about potential lag issues when using a 2.4GHz WiFi connection. The second is about the default Live2D models provided with the app. If you don't want to see these notifications every time you open VTube Studio, toggle the "Don't show again" button.
+
+## Understanding the Main Menu
 
 Now you should see the main menu for VTube Studio. The image below shows what each button does:
 
@@ -20,7 +22,9 @@ Some useful things to note about the menu options:
 * **Lock Model Position** ensures you won't accidentally move the model around when touching the screen. This does NOT disable the face tracking.
 * **Toggle Item Lock** locks/unlocks all items in the scene.
 
-Now let's see what happens when you click the "Show model selection bar" icon.
+## Importing a Live2d Model
+
+Now let's import a model. Press the "Change VTS Model" icon to bring up the model selection bar.
 
 <p float="left">
   <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/load_model_1.jpg" width="290" /> 
@@ -28,9 +32,7 @@ Now let's see what happens when you click the "Show model selection bar" icon.
   <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/load_model_3.jpg" width="290" /> 
 </p>
 
-The first item will open a guide on how to load your own models into the app (this document).
-
-Feel free to play around a bit by yourself inside the app! It comes with a few Live2D models, but of course you can also load your own ones (more on that later).
+VTube Studio comes with a few Live2D models included, but of course you can also load your own. The "Import your own Model" button will show instructions on how to structure the file path for your models so they show up in the app. 
 
 In the Steam-version, it'll open the folder that you have to put the models into in order to import them. The second button will unload the model if a model is currently loaded.
 
