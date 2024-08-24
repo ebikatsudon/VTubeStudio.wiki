@@ -2,31 +2,23 @@ VTube Studio consists of the smartphone app (iOS/Android) and the PC app (Window
 
 The very first time you start up VTube Studio, you'll be prompted to grant the app permission to access your media files, to take pictures, and to record video and audio. You must grant these permissions in order for VTube Studio to work properly.
 
-Once the app has started, you will see two pop-up notifications. The first is a warning about potential lag issues when using 2.4GHz WiFi connection. The second is about the default Live2D models provided with the app. If you don't want to see these notifications every time you open VTube Studio, toggle the "Don't show again" button.
+Once the app has started, you will see two pop-up notifications. The first is a warning about potential lag issues when using a 2.4GHz WiFi connection. The second is about the default Live2D models provided with the app. If you don't want to see these notifications every time you open VTube Studio, toggle the "Don't show again" button.
+
+Now you should see the main menu for VTube Studio. The image below shows what each button does:
 
 <p float="left">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/main_2.jpg" width="290" /> 
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/main_3.jpg" width="290" /> 
+  <img src="https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/main_menu_key.png" width="290" /> 
 </p>
 
-The 2.4GHz WiFi warning button for "more info" opens the Live2d free materials license agreement
+Some useful things to note about the menu options:
 
-Now you should see the main menu for VTube Studio (first image). The icons are as follows, from top to bottom:
-
-* Toggle camera preview image (see second image).
-  * The icon next to it starts the camera calibration without showing the camera preview. You can also calibrate by clicking on the camera preview image when it's shown.
-  * When using the webcam version, there is no way to show your webcam image in VTube Studio for privacy/security reasons.
-* Show model selection bar.
-  * The icon next to it opens the screenshot config. Using this, you can take screenshots directly from within the app, save them and share them on social media. Also supports PNG screenshots with transparent background.
-* Change background (shows background selection list).
-  * The icon next to it (the one with the star) opens the item/prop system config to import items into the scene. See the chapter [Item System](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-System) for more info.
-  * The icon next to that one (the one with three stars) opens the Item Scene config window to set up collections of items that can be turned on/off via Hotkeys. See the chapter [Item Scenes](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys) for more info.
-* Lock model position (will make sure you can't accidentally move the model around when touching the screen, face tracking will still move/animate the model).
-  * The icon next to it locks/unlocks all items in the scene. See the chapter "Item System" for
-more info.
-* Show settings, including VTube Studio model and hotkey setup.
-* Show logs (if you run into any issues/errors, check the log).
-* Hide main menu icons. Double-clicking anywhere on the screen will show the menu icons again.
+* **Calibrate Camera** starts the camera calibration _without_ showing the camera preview.
+  * You can also calibrate by clicking on the camera preview when it's shown.
+* **Take Screenshot** opens the screenshot config. This feature allows you to take screenshots directly in the app, save them, and share them on social media.
+* **Items** (single star) lets you import items into the scene. See the [Item System](https://github.com/ebikatsudon/VTubeStudio/wiki/Item-System) chapter for more info.
+* **Item Scenes** (three stars) lets you set up collections of items that can be turned on/off via hotkeys. See the [Item Scenes](https://github.com/ebikatsudon/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys) chapter for more info.
+* **Lock Model Position** ensures you won't accidentally move the model around when touching the screen. This does NOT disable the face tracking.
+* **Toggle Item Lock** locks/unlocks all items in the scene.
 
 Now let's see what happens when you click the "Show model selection bar" icon.
 
