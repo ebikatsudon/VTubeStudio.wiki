@@ -24,7 +24,7 @@ VTS Manual
 * [[Visual Effects]]
 * [[Spout2 Background]]
 * [[VTS Model Settings]]
-* [Expressions ("Stickers"/"Emotes")](https://github.com/DenchiSoft/VTubeStudio/wiki/Expressions-(a.k.a.-Stickers-or-Emotes))
+* [Expressions ("Stickers"/"Emotes")](https://github.com/ebikatsudon/VTubeStudio/wiki/Expressions-(a.k.a.-Stickers-or-Emotes))
 * [[Animations]]
 * [[Interaction between Animations, Tracking, Physics, etc.]]
 * [[Streaming to Mac/PC]]
@@ -32,8 +32,8 @@ VTS Manual
 * [[Starting without Steam]]
 * [[Starting as Admin]]
 * [[Restore old VTS Versions]]
-* [NVIDIA Broadcast Face Tracker](https://github.com/DenchiSoft/VTubeStudio/wiki/NVIDIA-Webcam-Tracker)
-* [Google Mediapipe Face Tracker](https://github.com/DenchiSoft/VTubeStudio/wiki/Mediapipe-Webcam-Tracker)
+* [NVIDIA Broadcast Face Tracker](https://github.com/ebikatsudon/VTubeStudio/wiki/NVIDIA-Webcam-Tracker)
+* [Google Mediapipe Face Tracker](https://github.com/ebikatsudon/VTubeStudio/wiki/Mediapipe-Webcam-Tracker)
 * [[Tobii Eye-Tracker]]
 * [[Hand-Tracking]]
 * [[Lipsync]]
@@ -43,21 +43,21 @@ VTS Manual
 * [[Item System]]
 * [[Live2D-Items]]
 * [[Web-Items]]
-* [Web-Item Plugins](https://github.com/DenchiSoft/VTubeStudio/wiki/Web-Item-%E2%80%90-Item-UUID-Listener)
+* [Web-Item Plugins](https://github.com/ebikatsudon/VTubeStudio/wiki/Web-Item-%E2%80%90-Item-UUID-Listener)
 * [[Recoloring Models and Items]]
 * [[Record Animations]]
 * [[Multiplayer]]
 * [[VNet Security]]
 * [[Twitch Interaction]]
 * [[Add Special ArtMesh Functionality]]
-* [Item Scenes & Item Hotkeys](https://github.com/DenchiSoft/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys)
-* [Plugins (YouTube, Twitch, etc.)](https://github.com/DenchiSoft/VTubeStudio/wiki/Plugins)
+* [Item Scenes & Item Hotkeys](https://github.com/ebikatsudon/VTubeStudio/wiki/Item-Scenes-and-Item-Hotkeys)
+* [Plugins (YouTube, Twitch, etc.)](https://github.com/ebikatsudon/VTubeStudio/wiki/Plugins)
 * [[VTube Studio Model File]]
 * [[Copy config between models]]
 * [[Sending data to VSeeFace]]
-* [Steam Workshop](https://github.com/DenchiSoft/VTubeStudio/wiki/Workshop)
-* [How to fix lag issues](https://github.com/DenchiSoft/VTubeStudio/wiki/Lag-Troubleshooting)
-* [How to fix webcam issues](https://github.com/DenchiSoft/VTubeStudio/wiki/Webcam-Troubleshooting)
+* [Steam Workshop](https://github.com/ebikatsudon/VTubeStudio/wiki/Workshop)
+* [How to fix lag issues](https://github.com/ebikatsudon/VTubeStudio/wiki/Lag-Troubleshooting)
+* [How to fix webcam issues](https://github.com/ebikatsudon/VTubeStudio/wiki/Webcam-Troubleshooting)
 * [[Live2D Cubism Editor Communication]]
 * [[FAQ]]
 * [[Privacy Policy, Licensing and Further Terms]]
