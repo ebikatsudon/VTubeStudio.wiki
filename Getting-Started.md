@@ -44,7 +44,7 @@ VTube Studio comes with a few example Live2D models for you to play around with.
 Of course, you can also load your own models into VTS! Pressing the "Change VTS Model" icon will bring up the model selection bar (see below).
 
 <p float="left">
-  <img src="https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/model_selection_bar.png" width="290" />
+  <img src="https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/model_selection_bar.PNG"/>
 </p>
 
 On the model selection bar, pressing the "Import your own Model" button will open a dialog with instructions on how to structure the file path for your models to import them. The file path will differ depending on what platform you're using:
