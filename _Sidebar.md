@@ -16,8 +16,8 @@ VTS Manual
 * [[Known Issues]]
 * [Where to get models?](https://github.com/ebikatsudon/VTubeStudio/wiki/Models/)
 * [[Android vs. iPhone vs. Webcam]]
+* [[Preparing your model for VTube Studio]]
 * [[Getting Started]]
-* [[Loading your own Models]]
 * [[Loading your own Backgrounds]]
 * [[VTube Studio Settings]]
 * [[Display Light Overlay]]
