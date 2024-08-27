@@ -4,7 +4,7 @@
 
 **VTube Studio** (also known as VTS) is an app that uses your smartphone or webcam to track your face and animate a [Live2D Cubism Model](https://www.live2d.com/en/) accordingly. The model can be shown directly on your phone, or the face-tracking data can be streamed over your local network to show the model on your PC.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/vts_basic_setup_detail_small.png|alt="Basic VTS Setup"]]
+[[https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/vts_basic_setup_new.png|alt="Basic VTS Setup"]]
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/hint_top.png]]
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/bunny_point.png|alt="Important Point!!"|height=59px|width=189px]]<br/>
