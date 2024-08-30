@@ -66,7 +66,7 @@ If VSeeFace and VTube Studio can't establish a connection, it's usually due to o
 * Your PC and iPhone/iPad are not on the same WiFi/local network. If your router has multiple WiFi networks, try all of them.
 * Your network is not set to "Private" on your PC. If your network is set as "Public," change it to "Private."
 
-For more detail on connectivity issues, refer to the [Connection Issues & Troubleshooting](https://github.com/DenchiSoft/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting) page. All of the issues on that page also apply to the VSeeFace connection.
+For more detail on connectivity issues, refer to the [Connection Issues & Troubleshooting](https://github.com/ebikatsudon/VTubeStudio/wiki/Connection-Issues-&-Troubleshooting) page. All of the issues on that page also apply to the VSeeFace connection.
 
 You can find more VSeeFace-specific info and troubleshooting steps on the VSeeFace website, https://www.vseeface.icu/.
 

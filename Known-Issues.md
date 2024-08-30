@@ -7,3 +7,7 @@ Due to an incompatibility with the used tracking library, face tracking will not
 I am always looking for replacements for that library, so as soon as I find something, I hope to restore compatibility.
 
 Currently I am looking into bringing Google Mediapipe to the Android version.
+
+# Incompatible Device: Avermedia Live Gamer Portable C875
+
+For now, having this device connected to your PC will cause VTube Studio to crash when selecting webcams. You'll have to disconnect for a moment when selecting and starting the webcam in VTS, otherwise it won't work.

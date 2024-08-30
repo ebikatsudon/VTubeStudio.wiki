@@ -30,7 +30,7 @@ The table below describes what each menu option does. Some of the options have l
 | [Settings](https://github.com/ebikatsudon/VTubeStudio/wiki/Vtube-Studio-Settings) | Opens the Settings menu | Both |
 | [Steam Workshop](https://github.com/ebikatsudon/VTubeStudio/wiki/Workshop) | Opens the Steam Workshop menu | PC |
 | System Log | Opens the System Log | Both |
-| [VNet Settings](https://github.com/ebikatsudon/VTubeStudio/wiki/Multiplayer) | Opens the VNet collab menu | PC |
+| [VNet Settings](https://github.com/ebikatsudon/VTubeStudio/wiki/VNet-Multiplayer-Overview) | Opens the VNet collab menu | PC |
 | Collab Participants | Opens the collab control screen | PC |
 
 > **Note:** In order to set up multiplayer collabs directly in VTS, you must first purchase the [VNet DLC](https://store.steampowered.com/app/2384550/VTube_Studio__VNet_Multiplayer_Collab/).
