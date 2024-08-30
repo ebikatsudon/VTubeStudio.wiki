@@ -2,6 +2,12 @@ This page contains solutions to common issues you may encounter when using VTS. 
 
 If none of the solutions work or your issue is not covered here, please make a support thread in the [VTube Studio Discord](https://discord.gg/VTubeStudio).
 
+To jump to a specific section or issue, click one of the links below.
+
+- [Connectivity Troubleshooting](https//github.com/ebikatsudon/VTubeStudio/wiki/VTS-Troubleshooting#connectivity-troubleshooting)
+- [VTS Lag Troubleshooting](https//github.com/ebikatsudon/VTubeStudio/wiki/VTS-Troubleshooting#vts-lag-troubleshooting)
+- [Webcam Troubleshooting](https//github.com/ebikatsudon/VTubeStudio/wiki/VTS-Troubleshooting#webcam-troubleshooting)
+
 # Connectivity Troubleshooting
 Under normal circumstances, you should have no problem connecting to VTube Studio. There also should be no delay, lag, or hiccups/spikes. The streaming should be smooth and should have at most around 10 milliseconds of delay.
 
@@ -51,9 +57,9 @@ macOS and iOS users can also try the following to fix lag issues:
   * To turn AirDrop back on after you're done streaming, run the following: `sudo ifconfig awdl0 up`
 * Turn off Bluetooth on your Mac and iPhone. You can follow [this guide](https://support.apple.com/en-ca/guide/mac-help/blth1008/mac) to turn off Bluetooth on your Mac.
 
-# Lag Troubleshooting
+# VTS Lag Troubleshooting
 
-If you experience lag in the program itself, first try rebooting your PC to see if that resolves the issue. If not, the following solutions may help:
+If you experience lag in VTube Studio itself, first try rebooting your PC to see if that resolves the issue. If not, the following solutions may help:
 
 ### Run VTube Studio as an Administrator
 
