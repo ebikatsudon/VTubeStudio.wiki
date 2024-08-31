@@ -2,24 +2,27 @@ This page contains solutions to common issues you may encounter when using VTS. 
 
 If none of the solutions work or your issue is not covered here, please make a support thread in the [VTube Studio Discord](https://discord.gg/VTubeStudio).
 
-To jump to a specific section or issue, click one of the links below.
+To jump to a specific section or issue, click one of the links below:
 
-- [Connectivity Troubleshooting](https//github.com/ebikatsudon/VTubeStudio/wiki/VTS-Troubleshooting#connectivity-troubleshooting)
-- [VTS Lag Troubleshooting](https//github.com/ebikatsudon/VTubeStudio/wiki/VTS-Troubleshooting#vts-lag-troubleshooting)
-- [Webcam Troubleshooting](https//github.com/ebikatsudon/VTubeStudio/wiki/VTS-Troubleshooting#webcam-troubleshooting)
+- [Connectivity Troubleshooting](#connectivity-troubleshooting)
+- [VTS Lag Troubleshooting](#vts-lag-troubleshooting)
+- [Webcam Troubleshooting](#webcam-troubleshooting)
 
 # Connectivity Troubleshooting
 Under normal circumstances, you should have no problem connecting to VTube Studio. There also should be no delay, lag, or hiccups/spikes. The streaming should be smooth and should have at most around 10 milliseconds of delay.
 
 However, depending on your local network setup, you may encounter some issues. If you're having trouble connecting your smartphone to the PC app (the mobile app is stuck on "Connecting…" or the server scan doesn't find anything), try going through these common solutions:
 
-### Firewall & Antivirus Issues
+## Firewall & Antivirus Issues
 
 * **Check if your firewall is blocking the connection.** In 90% of cases, this is what causes connectivity (and other) problems.
   * To test this, temporarily turn off your built-in firewall (Windows Defender) and any additional network security software you have. If this fixes the issue, turn them back on and add an exception for `VTube Studio.exe`.
-    * On PC, you may have to re-add VTube Studio to the firewall exceptions after downloading an update.
 
-### Network Issues
+>**Note:** Even if you've already added VTube Studio to your firewall exceptions in the past, you may have to do so again after downloading an update.
+
+[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/firewall_config.png]]
+
+## Network Issues
 * Check that both devices (PC/Mac and smartphone) are on the same network. If your PC and/or smartphone are connected to your router via cable, that's fine too.
   * If your router has multiple WiFi networks available, make sure you're using the same one for your PC and smartphone. Also, try each network.
 * On Windows, make sure the network you're using is set to Private.
@@ -28,16 +31,13 @@ However, depending on your local network setup, you may encounter some issues. I
 * Check your router settings. Sometimes there are privacy settings activated that prevent devices from discovering each other.
 * Network extending devices and access points like Google Nest may cause problems.
 
-### Other Issues
+## Other Issues
 * Make sure iOS/Android and the app are up to date.
 * If "Updates" are shown as 0, restart the app once.
-* If your smartphone can't detect your PC at all, there are issues with your network setup. To test this, use a network discovery/ping app and let them run a discovery on your network.
-  * Any "Network Scanner" app available on your smartphone's app store should work.
+* If your smartphone can't detect your PC at all, there are issues with your network setup. To test this, use a network discovery/ping app and let them run a discovery on your network. Any "Network Scanner" app available on your smartphone's app store should work.
 * The Steam version of VTube Studio may sometimes report the wrong server IP. To check this, run either `ipconfig` in your Windows command terminal or `ifconfig en0` in your macOS terminal. If the terminal shows IPs not listed in VTube Studio, try all of them in the smartphone app.
 
-[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/firewall_config.png]]
-
-## Network Lag Troubleshooting
+# Network Lag Troubleshooting
 
 If you experience lag or short breaks/freezes when streaming to PC, try the following solutions:
 * Restart your router.
@@ -47,7 +47,7 @@ If you experience lag or short breaks/freezes when streaming to PC, try the foll
 * Try changing the WiFi channel your router is using.
 * If the above solutions don't work, try out ping/network analyzer apps from your smartphone app store to analyze the network connection between your smartphone and PC. This can help you understand when/why the freezing occurs.
 
-### macOS/iOS-specific Network Issues
+## macOS/iOS-specific Network Issues
 
 macOS and iOS users can also try the following to fix lag issues:
 * Turn off location services. [This guide](https://osxdaily.com/2018/08/20/disable-location-services-mac/) explains how to turn location services off.
@@ -87,7 +87,7 @@ You can also see the full logs by checking the text files in the "Logs" folder n
 
 ### Disable "Performance Improvement" Apps
 
-Apps like MSI AfterBurner that improve game performance may actually cause performance/framerate issues in some cases. Turn them all off and see if that resolves your lag issues. If it does, check if you can add VTube Studio as an exception to those apps.
+Apps like MSI AfterBurner may actually cause performance/framerate issues in some cases. Turn them all off and see if that resolves your lag issues. If it does, see if you can add VTube Studio as an exception to those apps.
 
 Some other apps that can cause lagging/freezing are RTSS Rivatuner and Game Fire. Additionally, if you have Norton/BullGuard installed, make sure the "Game Optimizer" settings are off.
 
@@ -95,7 +95,7 @@ Some other apps that can cause lagging/freezing are RTSS Rivatuner and Game Fire
 
 ### Check Your Security Software
 
-If you're running an antivirus or other security software, make sure VTS is added as an exception. Some anti-malware programs can cause VTS to run very slowly, so try deactivating them temporarily and see if that helps. One anti-malware app that is known to cause issues for VTS is "IObit Malware Fighter".
+If you're running an antivirus or other security software, make sure VTS is added as an exception. Some anti-malware programs can cause VTS to run very slowly, so try deactivating them temporarily and see if that helps. One anti-malware app that is known to cause issues for VTS is "IObit Malware Fighter."
 
 > **Note:** If you have FS Protection or F-Secure, make sure to add VTube Studio as an exception. These antiviruses are known to cause PC crashes when launching VTube Studio.
 

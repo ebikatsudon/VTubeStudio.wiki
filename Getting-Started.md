@@ -1,10 +1,21 @@
-This page will walk you through the menu options for VTube Studio and give a brief overview of how to import and set up your Live2D model for streaming. If your model is 
+This page will walk you through the menu options for VTube Studio and give a brief overview of how to import and set up your Live2D model for streaming.
+
+> **Note:** If you have a 3D model, this page DOES NOT contain information on how to set up VTube Studio to work with VSeeFace. For that, please refer to the page on "[Sending Data to VSeeFace.](https://github.com/ebikatsudon/VTubeStudio/wiki/Vtube-Studio-Settings)"
+
+To jump to a specific section, click one of the links below:
+
+- [Starting the App](#starting-the-app)
+- [Understanding the Main Menu](#understanding-the-main-menu)
+- [Importing a Live2D Model](#importing-a-live2d-model)
+- [Configuring Your Model](#configuring-your-model)
+
+# Starting the App
 
 On your smartphone, the very first time you start up VTube Studio, you'll be prompted to grant the app permission to access your media files, to take pictures, and to record video and audio. You _must_ grant these permissions in order for VTube Studio to work properly.
 
 On both the mobile and PC versions, once the app has started, you will see two pop-up notifications. The first is a warning about potential lag issues when using a 2.4GHz WiFi connection. The second is about the default Live2D models provided with the app. If you don't want to see these notifications every time you open VTube Studio, toggle the "Don't show again" button.
 
-## Understanding the Main Menu
+# Understanding the Main Menu
 
 The main menus for the mobile app and PC versions of VTube Studio are very similar -- you can see the slight differences between both versions below (mobile on the left, PC on the right).
 
@@ -37,7 +48,7 @@ The table below describes what each menu option does. Some of the options have l
 
 You may notice there's no option to toggle the camera preview in the PC version. This is done intentionally for privacy/security reasons.
 
-## Importing a Live2D Model
+# Importing a Live2D Model
 
 VTube Studio comes with a few example Live2D models for you to play around with. Aside from Akari, all of them belong to Live2D Inc., so if you want to use them in your streams please refer to Live2D's [Licensing Agreement](https://www.live2d.jp/en/terms/live2d-free-material-license-agreement/).
 
@@ -61,7 +72,7 @@ You should now be able to see your model in the model selection bar. If not, mak
 
 After clicking a model, it will be loaded into the scene.
 
-### Sending Your Model from PC to Smartphone
+## Sending Your Model from PC to Smartphone
 
 > **Note:** You don't need to have the model on your smartphone if you just want to use the phone for tracking, but it can be nice for making short videos for Twitter/TikTok/YouTube Shorts.
 
@@ -73,7 +84,7 @@ First, load the model in VTS on your PC. Then connect your smartphone to your co
 
 If you already have the model on your smartphone, doing this will overwrite the files.
 
-## Configuring Your Model
+# Configuring Your Model
 
 When loading a new model into VTube Studio for the first time, you'll be asked to run the **"Auto-Setup."** This will set the model up based on default Live2D parameter names and value ranges. You can also run Auto-Setup manually, under `Settings > Model Settings > Auto Setup`.
 
