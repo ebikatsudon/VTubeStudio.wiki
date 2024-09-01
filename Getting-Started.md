@@ -8,6 +8,7 @@ To jump to a specific section, click one of the links below:
 - [Understanding the Main Menu](#understanding-the-main-menu)
 - [Importing a Live2D Model](#importing-a-live2d-model)
 - [Configuring Your Model](#configuring-your-model)
+- [Video Tutorial on Loading Your Model](#video-tutorial)
 
 # Starting the App
 
@@ -48,6 +49,8 @@ The table below describes what each menu option does. Some of the options have l
 
 You may notice there's no option to toggle the camera preview in the PC version. This is done intentionally for privacy/security reasons.
 
+To close the app, you can double press/tap to bring up the main menu. Then go to `Settings -> General Configuration -> Close App`.
+
 # Importing a Live2D Model
 
 VTube Studio comes with a few example Live2D models for you to play around with. Aside from Akari, all of them belong to Live2D Inc., so if you want to use them in your streams please refer to Live2D's [Licensing Agreement](https://www.live2d.jp/en/terms/live2d-free-material-license-agreement/).
@@ -62,11 +65,29 @@ On the model selection bar, pressing the "Import your own Model" button will ope
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/model_data_folder.png]]
 
-In the PC version of VTS, you can also directly open the folder you'll be putting your models into by pressing the "Open folder" button in the dialog that comes up after pressing "Import your own Model." Alternatively, you can go to the Settings menu and navigate to General Settings & External Connections (first tab) -- under the "General Configuration" section, there will be a button titled "Open data folder." This button will open the StreamingAssets folder, which in turn contains the Live2DModels folder where you should put your model files.
+In the PC version of VTS, you can also directly open the folder you'll be putting your models into by pressing the "Open folder" button in the dialog that comes up after pressing "Import your own Model."
+
+[[https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/import_model_instructions.png]]
+
+Alternatively, you can go to the `Settings` menu and navigate to `General Settings & External Connections` (first tab) -- under the "General Configuration" section, there will be a button titled "Open data folder." This button will open the `StreamingAssets` folder, which in turn contains the `Live2DModels folder` where you should put the folder containing all of your model's files.
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/open_data_folder.png]]
 
-If VTube Studio is already running when you import your model, restart the program. Whenever VTS starts up it will automatically look for new Live2D models and create a VTube Studio Model (VTS Model, **\<Live2D-Model-Name\>.vtube.json**) in the same folder. This file is human-readable and contains all information about your VTube Studio model setup. More info on the VTube Studio Model [here](https://github.com/ebikatsudon/VTubeStudio/wiki/Vtube-Studio-Model-File).
+[[https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/streaming_assets_folder.png]]
+
+Your model folder should, at minimum, contain the following:
+* **model3.json** file (the model's index file)
+* **.moc3** file (the model's data file)
+* **physics3.json** file (the model's physics file)
+* The model's **texture folder**, usually named `<model>.<resolution>`
+
+[[https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/model_files.png]]
+
+For more information on these files and what they do, refer to the section on [[Preparing your model for Vtube Studio]].
+
+If you have Live2D animations or expressions for your model, those should also be placed directly in the folder or within a subfolder. Ideally you should also include a 512x512px image file (.png or .jpg) as the model's icon that will show up in the model selection bar.
+
+If VTube Studio is already running when you import your model, restart the program. Whenever VTS starts up it will automatically look for new Live2D models and create a VTube Studio Model (**\<Live2D-Model-Name\>.vtube.json**) file in the same folder. This file is human-readable and contains all information about your VTube Studio model setup. More info on the VTube Studio Model [here](https://github.com/ebikatsudon/VTubeStudio/wiki/Vtube-Studio-Model-File).
 
 You should now be able to see your model in the model selection bar. If not, make sure all files are present and there are no errors in the logs.
 
@@ -100,6 +121,8 @@ Once your model is configured, it will mirror your movement and facial expressio
 
 > On iOS, you may have to open the camera preview once after installing the app before the model will move.
 
+# Calibrating the Camera
+
 At this point, you may want to double-check your camera calibration and note how the tracking is reflected in your model's movements. On smartphone, if you want to re-calibrate the camera, you can either press the "Calibrate Camera" button or directly press the camera preview window. If you're using a webcam on your PC, go to `Settings > Webcam, Tracking, Video & Visual Settings (second tab) > Camera ON > Calibrate`.
 
 When calibrating your camera, make sure to keep your face at a normal distance from the camera with a neutral expression on your face. This is especially important for Android/webcam; iOS only needs calibration to reset the face direction.
@@ -108,7 +131,7 @@ If you're using VTS on your phone, once your model is set up and calibrated, you
 
 Now your model is all set up, and you're ready to start streaming!
 
-## Video Tutorial
+# Video Tutorial
 
 For a step-by-step video explanation on how to load your Live2D model, check out this link:
 
