@@ -41,7 +41,7 @@ VTS Manual
 * [VTS Troubleshooting](https://github.com/ebikatsudon/VTubeStudio/wiki/VTS-Troubleshooting)
 * [[Live2D Cubism Editor Communication]]
 * [[Known Issues]]
-* [[FAQ]]
+* [Frequently Asked Questions](https://github.com/ebikatsudon/VTubeStudio/wiki/FAQ)
 
 ### [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/usagi_icon_small_w.png|height=36px|width=30px]] VTS Settings & Features
 
