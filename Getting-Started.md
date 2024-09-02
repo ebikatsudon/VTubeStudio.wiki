@@ -8,6 +8,7 @@ To jump to a specific section, click one of the links below:
 - [Understanding the Main Menu](#understanding-the-main-menu)
 - [Importing a Live2D Model](#importing-a-live2d-model)
 - [Configuring Your Model](#configuring-your-model)
+- [Calibrating the Camera](#calibrating-the-camera)
 - [Video Tutorial on Loading Your Model](#video-tutorial)
 
 # Starting the App
@@ -73,7 +74,7 @@ Alternatively, you can go to the `Settings` menu and navigate to `General Settin
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/open_data_folder.png]]
 
-[[https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/streaming_assets_folder.png]]
+[[https://raw.githubusercontent.com/wiki/ebikatsudon/VTubeStudio/img/streaming_assets_folder.PNG]]
 
 Your model folder should, at minimum, contain the following:
 * **model3.json** file (the model's index file)
