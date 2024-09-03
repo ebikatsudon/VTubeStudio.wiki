@@ -1,5 +1,7 @@
 [[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/logo/vts_logo_with_name.png|alt="VTube Studio Logo"|width=630px]]](https://github.com/DenchiSoft/VTubeStudio/wiki)
 
+[[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/screenshots/screenshots_all.png|alt="Screenshots"]]](https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/screenshots/screenshots_all.png)
+
 ## Welcome to the VTube Studio Manual!
 
 **VTube Studio** (also known as VTS) is an app that uses your smartphone or webcam to track your face and animate a [Live2D Cubism Model](https://www.live2d.com/en/) accordingly. The model can be shown directly on your phone, or the face-tracking data can be streamed over your local network to show the model on your PC.
@@ -60,5 +62,3 @@ https://victorious-visor-592.notion.site/VTS-Wiki_JP-31c47e39f2964075902ec411160
 
 **This manual is also available in Chinese:**  <br>
 **本手册有由 @Elegetic 与 @genthz 翻译的 [中文版本](https://github.com/Elegetic/VTubeStudio/wiki) 以及由 @Mouwoo 翻译的 [中文版本](https://github.com/Mouwoo/VTubeStudio/wiki) (最新版)**
-
-[[[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/screenshots/screenshots_all.png|alt="Screenshots"]]](https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/screenshots/screenshots_all.png)
