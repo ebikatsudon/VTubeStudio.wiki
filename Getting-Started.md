@@ -43,10 +43,10 @@ The table below describes what each menu option does. Some of the options have l
 | [Settings](https://github.com/ebikatsudon/VTubeStudio/wiki/Vtube-Studio-Settings) | Opens the Settings menu | Both |
 | [Steam Workshop](https://github.com/ebikatsudon/VTubeStudio/wiki/Workshop) | Opens the Steam Workshop menu | PC |
 | System Log | Opens the System Log | Both |
-| [VNet Settings](https://github.com/ebikatsudon/VTubeStudio/wiki/VNet-Multiplayer-Overview) | Opens the VNet collab menu | PC |
-| Collab Participants | Opens the collab control screen | PC |
+| [VNet Settings*](https://github.com/ebikatsudon/VTubeStudio/wiki/VNet-Multiplayer-Overview) | Opens the VNet collab menu | PC |
+| Collab Participants* | Opens the collab control screen | PC |
 
-> **Note:** In order to set up multiplayer collabs directly in VTS, you must first purchase the [VNet DLC](https://store.steampowered.com/app/2384550/VTube_Studio__VNet_Multiplayer_Collab/).
+> *In order to set up multiplayer collabs directly in VTS, you must first purchase the [VNet DLC](https://store.steampowered.com/app/2384550/VTube_Studio__VNet_Multiplayer_Collab/).
 
 You may notice there's no option to toggle the camera preview in the PC version. This is done intentionally for privacy/security reasons.
 
@@ -98,9 +98,11 @@ After clicking a model, it will be loaded into the scene.
 
 > **Note:** You don't need to have the model on your smartphone if you just want to use the phone for tracking, but it can be nice for making short videos for Twitter/TikTok/YouTube Shorts.
 
-You can use the method described above to load the model onto your phone manually. However, VTube Studio can also directly send your model from your PC to your smartphone.
+You can use the method described above to load the model onto your phone manually. However, VTube Studio can also directly send your model from your PC to your smartphone. To do so, follow these steps:
 
-First, load the model in VTS on your PC. Then connect your smartphone to your computer via WiFi (Android & iOS) or USB (iOS only). After that, on your PC, navigate to the third tab of the Settings menu in VTS (labeled "Model Settings"). Finally, press the "Send Model to Phone" button on the right side of the screen and click "OK" on the subsequent pop-up.
+1. Load your model in VTS on your PC.
+2. Connect your smartphone to your computer via WiFi (Android & iOS) or USB (iOS only).
+3. On your PC, navigate to the third tab of the Settings menu in VTS (labeled "Model Settings"). Press the "Send Model to Phone" button on the right side of the screen and click "OK" on the subsequent pop-up.
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/send_model_to_phone_1.png]]
 
@@ -112,7 +114,7 @@ When loading a new model into VTube Studio for the first time, you'll be asked t
 
 [[https://raw.githubusercontent.com/wiki/DenchiSoft/VTubeStudio/img/auto_setup.png]]
 
-When running the Auto-Setup, VTube Studio will automatically look for default Live2D parameters in your model. VTube Studio will assume that you have used default Live2D parameter IDs and parameter names and set up your VTube Studio accordingly. You can learn more about the default IDs [here](https://docs.live2d.com/cubism-editor-manual/standard-parametor-list/?locale=en_us).
+When running the Auto-Setup, VTube Studio will automatically look for default Live2D parameters in your model. VTube Studio will assume that you have used default Live2D parameter IDs and parameter names and set up your VTube Studio accordingly. You can learn more about the default IDs [on the Live2D website](https://docs.live2d.com/cubism-editor-manual/standard-parametor-list/?locale=en_us).
 
 If your model is not set up using the default IDs, you will have to set your model up manually. This is explained in detail in the wiki page on ["VTS Model Settings."](https://github.com/ebikatsudon/VTubeStudio/wiki/VTS-Model-Settings#vts-parameter-setup)
 
